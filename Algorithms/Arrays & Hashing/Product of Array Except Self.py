@@ -17,19 +17,11 @@ class Solution:
             for i in range(n-1,-1,-1):
                     base[i]*=rproduct
                     rproduct*=nums[i]
-            return base
-           
-            
-                  
-                  
-            
+            return base           
   
 def main():
             sol=Solution()
             print(sol.productExceptSelf([1 , 2 , 3 , 4]))
             
-
-
-      
 if __name__ == "__main__":
             main()
